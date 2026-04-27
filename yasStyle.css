@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.5;
+}
+
+/* Header Styling */
+.app-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 15px 20px;
+    background: #111;
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-bar {
+    display: flex;
+    flex-direction: column;
+}
+
+.nav-bar ul {
+    display: flex;
+    list-style: none;
+    
+    gap: 1vw;
+}
+
+.menu-toggle {
+    display: block;  
+    font-size: 30px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.nav-actions li a {
+    color: white;
+    text-decoration: none;
+}
+
+
+ .nav-actions {
+        display: flex; 
+        flex-direction: column;
+    }
+
+/* Menu Links */
+.nav-actions li a {
+    color: white;
+    text-decoration: none;
+}
+
+
+.nav-actions.hide {
+    display: none; /* Hide nav when 'hide' class is added */
+}
+
+
+.nav-actions.show {
+    opacity: 1;
+
+}
+
+.pro-btn {
+    background-color: #a855f7;
+}
+
+
+/* Update the main detail page container to use Flexbox */
+.detail-page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Ensure the page is at least full-screen height */
+    margin: 0;
+    background-color: #000; /* Matching the black background of the reference */
+}
+
+/* Ensure the main container grows to push the button down */
+.mainContainer {
+    flex: 1; /* This takes up all available space, pushing the footer/button down */
+    width: 100%;
+    padding: 20px;
+    position: relative; /* Useful if you layer text over the image later */
+    color: #fff;
+}
+
+/* --- The Purple Button --- */
+.create-btn {
+    display: block;
+    width: calc(100% - 40px); /* Fill the width, with padding on sides */
+    max-width: 400px; /* Optional: prevents it from getting too wide on tablets */
+    margin: 0 auto 20px auto; /* Centers the button and gives 20px bottom space */
+    
+    background-color: #8B3DFF; /* That exact purple color from the reference */
+    color: white;
+    font-size: 18px; /* Standard, bold size */
+    font-weight: 600; /* Semi-bold text */
+    padding: 16px 20px; /* Vertically thick like the mobile app */
+    
+    border: none;
+    border-radius: 50px; /* High radius creates the pill/capsule shape */
+    
+    cursor: pointer;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4); /* Optional: Soft shadow for depth */
+    transition: all 0.2s ease;
+}
+
+/* Hover and active effects */
+.create-btn:hover {
+    background-color: #7A33E8; /* Slightly darker purple on hover */
+    transform: translateY(-1px); /* Slight lift */
+}
+
+.create-btn:active {
+    background-color: #6C2CCB;
+    transform: translateY(1px); /* Slight press */
+}
+
+/* Gallery Section */
+.all-sections {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); /* Creates a flexible grid layout */
+    gap: 20px; /* Space between cards */
+    width: 100%;
+    padding: 20px;
+}
+
+/* Gallery Card */
+.gallery-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Soft shadow */
+    overflow: hidden; /* Rounded corners with no overflow */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth hover effect */
+}
+
+.gallery-card:hover {
+    transform: translateY(-10px); /* Lift effect on hover */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Stronger shadow on hover */
+}
+
+/* Gallery Image */
+.gallery-image {
+    width: 100%;
+    height: 100%; /* Fixed height for the image */
+    object-fit: cover; /* Ensure images are resized properly */
+    border-bottom: 2px solid #f1f1f1; /* Add a subtle border below images */
+    
+}
+
+/* Card Content */
+.gallery-card .content {
+    padding: 20px;
+    text-align: center;
+}
+
+.gallery-card .content h3 {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.gallery-card .content p {
+    font-size: 1rem;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+/* Hover Effects */
+.gallery-card .content a {
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: #3498db; /* Bright blue button */
+    color: #fff;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.gallery-card .content a:hover {
+    background-color: #2980b9; /* Darker blue when hovering */
+}
+
+
+
+@media (min-width: 431px) {
+    .nav-actions {
+        display: flex; 
+        flex-direction: row;
+    }
+
+    .menu-toggle {
+        display: none;  
+    }
+} 
